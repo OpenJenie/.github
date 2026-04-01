@@ -1,7 +1,8 @@
 # OpenJenie Community Health
 
 This repository stores the default community health files for the
-[OpenJenie](https://github.com/OpenJenie) organization.
+<a href="https://github.com/OpenJenie" target="_blank" rel="noopener noreferrer">OpenJenie</a>
+organization.
 
 If a repository in the organization does not define its own community files,
 GitHub will fall back to the defaults in this repository.

@@ -77,5 +77,6 @@ process and helps keep quality high across the organization.
 
 - Bugs and feature requests: open an issue in the relevant repository.
 - General questions: use the repo's discussion space if available or join the
-  OpenJenie Discord community at <https://discord.gg/openjenie>.
+  OpenJenie Discord community at
+  <a href="https://discord.gg/openjenie" target="_blank" rel="noopener noreferrer">discord.gg/openjenie</a>.
 - Security issues: follow the reporting steps in `SECURITY.md`.
