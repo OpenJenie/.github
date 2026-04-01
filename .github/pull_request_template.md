@@ -1,14 +1,15 @@
 ## Summary
 
-Describe what changed and why.
+- what changed
+- why it changed
 
-## Testing
+## Verification
 
-- [ ] Tests added or updated when needed
 - [ ] Relevant local checks passed
+- [ ] Tests added or updated when needed
 
-## Checklist
+## Notes
 
-- [ ] Docs updated if needed
-- [ ] Screenshots included for UI changes
-- [ ] Change is scoped and ready for review
+- docs updated if needed
+- screenshots included for UI changes
+- scope decisions or follow-up work, if any
